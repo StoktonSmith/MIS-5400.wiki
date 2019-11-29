@@ -6,5 +6,5 @@ The database_connection.py is a file that creates a team and player table in our
 ## Flask Web App 
 The flask_web_app.py hosts a flask web app which returns different types of NHL Data. You can do GET and POST requests and it will pull and write to the Database. 
 
-##HTML Landing Page
+## HTML Landing Page
 The home.html file contains html and css code that modify the look of the home page and add helpful links.
